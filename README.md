@@ -1,2 +1,1 @@
-# canvas
-asset background canvas
+# JANGAN PERNAH NGAKU CANVAS PUNYA LU 😂
